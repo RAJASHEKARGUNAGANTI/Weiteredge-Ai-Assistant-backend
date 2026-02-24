@@ -5,7 +5,7 @@ let docs = null;
 
 function loadDocs() {
   if (!docs) {
-    const filePath = path.join(__dirname, "..", "..", "docs.json");
+    const filePath = path.join(__dirname, "..", "docs.json");
     const raw = fs.readFileSync(filePath, "utf-8");
     docs = JSON.parse(raw);
   }
